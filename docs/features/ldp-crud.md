@@ -42,7 +42,7 @@ curl -X DELETE http://localhost:3000/alice/public/data.json \
 
 ## Conditional Requests
 
-Use ETags for safe concurrent updates:
+Use ETags for safe concurrent updates (see [ETags and Conditional Requests](../core-concepts/etags) for the full rules):
 
 ```bash
 # Get current ETag
