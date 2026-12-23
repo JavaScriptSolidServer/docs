@@ -21,6 +21,7 @@ const sidebars: SidebarsConfig = {
         'core-concepts/json-ld-first',
         'core-concepts/pods-and-resources',
         'core-concepts/content-negotiation',
+        'core-concepts/etags',
       ],
     },
     {
